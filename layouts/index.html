@@ -303,7 +303,7 @@ footer{text-align:center;color:var(--dim);padding:34px var(--pad) 24px}
       <div class="lab mono"><span>about.md</span><span>01</span></div>
       <p class="big">I make release day a non-event.</p>
       <p>Right now I'm an <b>Application Engineer at LENSEC</b>. I set up our on-prem <b>Azure DevOps Server</b>, built the pipeline from <b>Test to UAT to Production</b>, and added Fortify and SonarQube scans so security issues are caught before anything ships.</p>
-      <p>Before that I ran Azure and Microsoft 365 as a Cloud Engineer. In my own projects, I built a DevSecOps platform on AWS EKS with Terraform, Helm and Argo CD.</p>
+      <p>Before that I ran Azure and Microsoft 365 as a Cloud Engineer. With a colleague, I built a DevSecOps platform on AWS EKS with Terraform, Helm and Argo CD.</p>
       <div class="tags"><span class="tag">Cairo, Egypt</span><span class="tag">B.Sc. Comm. &amp; Electrical Eng.</span><span class="tag">Open to Egypt · KSA · UAE · Qatar · Remote</span></div>
     </div>
     <div class="card b-term fx d1">
@@ -316,7 +316,7 @@ footer{text-align:center;color:var(--dim);padding:34px var(--pad) 24px}
     </div>
     <div class="card b-cap fx"><div class="ic"><svg viewBox="0 0 24 24" stroke="#5ef2ff"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M7.5 12h4l5-5M11.5 12l5 5"/></svg></div><h3>Delivery pipelines</h3><p>Multi-stage CI/CD on Azure DevOps, GitHub Actions and Jenkins that stays boring in production.</p></div>
     <div class="card b-cap fx d1"><div class="ic"><svg viewBox="0 0 24 24" stroke="#8f7bff"><path d="M12 2l8.66 5v10L12 22l-8.66-5V7z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Cloud-native platforms</h3><p>EKS built with Terraform, delivered by Helm and Argo CD. Git is the source of truth.</p></div>
-    <div class="card b-cap fx d2"><div class="ic"><svg viewBox="0 0 24 24" stroke="#4dffa6"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Security as a gate</h3><p>Fortify, SonarQube, Trivy and Gitleaks in the pipeline. Secrets live in Vault, never in the repo.</p></div>
+    <div class="card b-cap fx d2"><div class="ic"><svg viewBox="0 0 24 24" stroke="#4dffa6"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Security built in</h3><p>Fortify, SonarQube, Trivy and Gitleaks in the pipeline. Secrets live in Vault, never in the repo.</p></div>
     <div class="card b-cap fx d3"><div class="ic"><svg viewBox="0 0 24 24" stroke="#ff6ad5"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></div><h3>Observability</h3><p>Prometheus and Grafana as code, plus Datadog and Azure Monitor. Alerts before users notice.</p></div>
     <div class="card b-certs fx">
       <div class="certs">
@@ -333,7 +333,7 @@ footer{text-align:center;color:var(--dim);padding:34px var(--pad) 24px}
 
 <!-- PIPELINE -->
 <section class="wrap sec" id="ship">
-  <div class="sh fx"><div><div class="t mono">02 — How I ship</div><h2>Every release <b class="grad">earns its way</b> to production.</h2></div><p>Security and quality gates at every stage. Nothing skips the line.</p></div>
+  <div class="sh fx"><div><div class="t mono">02 — How I ship</div><h2>Every release <b class="grad">earns its way</b> to production.</h2></div><p>Security and quality checks from commit to production.</p></div>
   <div class="card hud pipe fx" id="pipe">
     <div class="ptop mono"><span class="cmd"><b>❯</b> <i>pipeline run</i> --target prod --gates strict</span><span class="pst" id="pst"><span class="pulse"></span><span id="ptxt">running</span></span></div>
     <div class="rail" id="rail"><div class="fill" id="fill"></div></div>
@@ -349,7 +349,7 @@ footer{text-align:center;color:var(--dim);padding:34px var(--pad) 24px}
       <div>
         <div class="mono" style="color:var(--c1)">✦ Flagship · Jan – Feb 2026</div>
         <h3>Cloud-Native DevSecOps Platform</h3>
-        <p>A production-style platform running a microservices voting app on AWS EKS, with separate Azure DevOps pipelines for infrastructure, platform tooling and application delivery.</p>
+        <p>Built with a colleague. A production-style platform running a microservices voting app on AWS EKS, with separate Azure DevOps pipelines for infrastructure, platform tooling and application delivery.</p>
         <ul>
           <li><span class="mono">Infra</span><span>VPC, IAM, EKS, IRSA, API Gateway and Cognito with Terraform</span></li>
           <li><span class="mono">Deliver</span><span>Helm charts deployed by Argo CD (GitOps)</span></li>
@@ -476,7 +476,7 @@ function runTerm(){if(tdone)return;tdone=true;if(RM){term.innerHTML=script.map(f
 
 /* experience tabs */
 var X=[['Jun 2026 → now','Application Engineer','LENSEC · Remote',['Set up an on-prem Azure DevOps Server for 30 users and migrated the existing project collections','Built the CI/CD pipeline that deploys to Test, UAT and Production','Added Fortify and SonarQube scans so security issues are caught before release','Deploy products on Linux and Windows with Docker, Kubernetes, Bash and PowerShell, and trace microservices issues to their root cause']],
- ['Nov 2025 → Jun 2026','Cloud Engineer','LEVANTAR · Hyde Park, Egypt',['Held Global Admin for Microsoft 365, ran Azure and hybrid cloud, and secured access with Entra ID policies','Shipped web apps to App Service and VMs with GitHub Actions','Monitored infrastructure, apps and logs with Azure Monitor and Log Analytics']],
+ ['Nov 2025 → Jun 2026','Cloud Engineer','LEVANTAR · Part-time · Hyde Park, Egypt',['Held Global Admin for Microsoft 365, and managed accounts and devices with Active Directory and Intune','Ran hybrid cloud on Azure, with Entra ID policies that control who can reach each service','Hosted web apps on App Service and VMs, released them with GitHub Actions, and watched them in Azure Monitor']],
  ['Sep 2025 → Feb 2026','DevOps Engineer Intern','National Telecommunication Institute · Smart Village',['Linux administration on RHEL and Ubuntu, with automation in Bash, Python and Ansible','Containerised workloads with Docker, Kubernetes and Helm','Applied SAST/DAST scanning with Fortify and SonarQube']],
  ['Aug 2024 → Apr 2025','DevOps Engineer Intern','Digital Egypt Pioneers Initiative · Remote',['Provisioned cloud infrastructure with Terraform and Ansible','Deployed Prometheus and Grafana monitoring','Supported deployment and scaling of containerised applications']]];
 var tabs=$('#tabs'),pane=$('#pane');
